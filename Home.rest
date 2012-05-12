@@ -1,0 +1,12 @@
+Welcome to the wandbox wiki!
+
+hoge ::
+
+ fuga
+
+
+```python
+import hoge
+x = [False in _ for range(0, 10)]
+print x
+```
